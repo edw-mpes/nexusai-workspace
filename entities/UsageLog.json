@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "properties": {
+    "api_key_id": {
+      "type": "string"
+    },
+    "service": {
+      "type": "string"
+    },
+    "tokens_used": {
+      "type": "number"
+    },
+    "cost_estimate": {
+      "type": "number"
+    },
+    "endpoint": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "error",
+        "rate_limited"
+      ]
+    },
+    "response_time_ms": {
+      "type": "number"
+    },
+    "project_id": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "UsageLog"
+}

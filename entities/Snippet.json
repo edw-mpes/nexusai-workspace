@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "pinned": {
+      "type": "boolean"
+    },
+    "ai_generated": {
+      "type": "boolean"
+    }
+  },
+  "required": [],
+  "name": "Snippet"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "avatar": {
+      "type": "string"
+    },
+    "system_prompt": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "api_key_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive",
+        "training"
+      ]
+    },
+    "conversation_count": {
+      "type": "number"
+    },
+    "personality": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "AIAgent"
+}
